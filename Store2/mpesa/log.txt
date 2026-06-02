@@ -1,0 +1,2 @@
+[2026-05-17 17:38:55] CALLBACK PAYLOAD: {"Body":{"stkCallback":{"MerchantRequestID":"c2f5-42c3-bd54-c21a5b32d2e821516","CheckoutRequestID":"ws_CO_17052026183828601758023453","ResultCode":1037,"ResultDesc":"No response from user."}}}
+[2026-05-17 17:39:59] CALLBACK PAYLOAD: {"Body":{"stkCallback":{"MerchantRequestID":"e506-4549-bc20-4b4ca80c6c4543612","CheckoutRequestID":"ws_CO_17052026183957988758023453","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached."}}}

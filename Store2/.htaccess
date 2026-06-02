@@ -1,0 +1,15 @@
+# Front-controller for Apache (WAMP): only route to index.php when file/folder does not exist
+
+RewriteEngine On
+
+# If the request maps to an existing file or directory, serve it directly.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Otherwise route to the main entry point.
+RewriteRule ^(.*)$ index.php [QSA,L]
+
+# Block direct directory listing for admin (PHP routes are still protected by auth)
+Options -Indexes
+
+
